@@ -825,12 +825,11 @@ def build_comment_page(a):
     <details class="cmt-write" id="write">
       <summary>用 GitHub 账号写评论 / 回复（展开评论框）</summary>
       <p class="muted" style="margin:14px 0 12px;font-size:13.5px">
-        点「Sign in with GitHub」授权后即可发表，评论同步到本仓库 Issue，无需注册新账号。
-        第一次使用需仓库所有者安装一次 utterances（下方有说明）。
+        本评论采用 <a href="https://utteranc.es/" target="_blank" rel="noopener">utterances</a> 应用，使用 GitHub 账号发表。
       </p>
       <div class="cmt-embed" id="cmt-embed">
-        <p class="cmt-tip" id="cmt-tip">展开后加载评论框；若长时间空白，可查看下方安装说明，或
-          <a href="https://github.com/{UTTERANCES_REPO}/issues" target="_blank" rel="noopener">直接去仓库 Issues 留言</a>。</p>
+        <p class="cmt-tip" id="cmt-tip">评论框加载中……若长时间空白，请刷新页面，或
+          <a href="https://github.com/{UTTERANCES_REPO}/issues" target="_blank" rel="noopener">直接到仓库 Issues 留言</a>。</p>
       </div>
     </details>
     <script>
@@ -865,14 +864,6 @@ def build_comment_page(a):
       d.addEventListener('toggle', function () {{ if (d.open) loadUtterances(); }});
     }})();
     </script>
-    <details class="cmt-help">
-      <summary>第一次怎么开启评论（仓库所有者操作一次）</summary>
-      <ol class="cmt-steps">
-        <li>打开 <a href="https://github.com/apps/utterances" target="_blank" rel="noopener">github.com/apps/utterances</a>，点 Install。</li>
-        <li>选择账号 <b>jichangtuijian2027</b>，只勾选仓库 <b>jichangtuijian2027.github.io</b>，确认安装。</li>
-        <li>回到本页展开评论框即可；首次发评论会自动在该仓库建一个带 <code>comment</code> 标签的 Issue。</li>
-      </ol>
-    </details>
   </div>
 
   <div class="section" style="padding:6px 0 10px">

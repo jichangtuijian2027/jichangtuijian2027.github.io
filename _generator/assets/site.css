@@ -702,18 +702,6 @@ table.rank a:hover { color: var(--brand); }
 }
 .cmt-tip { margin: 12px 0 0; font-size: 12.5px; color: var(--muted); }
 
-.cmt-help { margin-top: 16px; font-size: 13.5px; color: var(--txt-2); }
-.cmt-help summary { cursor: pointer; color: var(--brand); }
-.cmt-steps { margin: 10px 0 0; padding-left: 20px; }
-.cmt-steps li { margin: 6px 0; }
-.cmt-help code {
-  font-family: var(--mono);
-  font-size: 12.5px;
-  padding: 1px 5px;
-  border-radius: 5px;
-  background: rgba(255, 255, 255, 0.07);
-}
-
 /* ---------- Footer ---------- */
 .site-footer {
   margin-top: 40px;
