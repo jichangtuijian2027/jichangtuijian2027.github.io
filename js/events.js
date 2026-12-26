@@ -221,7 +221,6 @@ Fluid.events = {
 |     |_____|   [___]'.__.'_/[___]'.__.;__]     |
 |                                               |
 |            Powered by Hexo x Fluid            |
-| https://github.com/fluid-dev/hexo-theme-fluid |
 |                                               |
 -------------------------------------------------
     `);
