@@ -753,12 +753,14 @@ def build_detail(a, idx):
   <p class="notice" style="margin:22px 0 0"><strong>提示：</strong>本页信息整理自公开资料与个人使用记录，不构成购买建议。机场改价、换域名、跑路都发生过，请自行评估风险并遵守所在地法律法规。</p>
 </div>
 """
+    seo_title = a.get("seo_title") or f"{a['name']}怎么样 | {a['price']}·{a['line']} 机场测评 - 2026-2027 机场大盘点"
+    seo_keywords = a.get("seo_keywords") or f"{a['name']},机场测评,{a['line']},机场推荐,{a['protocols']}"
     return page(
-        f"{a['name']}怎么样 | {a['price']}·{a['line']} 机场测评 - 2026-2027 机场大盘点",
+        seo_title,
         f"{a['name']}：{a['summary']}月付折算 {a['price']}，{a['line']}，{a['devices']}，含优势、缺点、套餐价格与官网入口。",
         body,
         f"/jctj2027/{a['slug']}.html",
-        f"{a['name']},机场测评,{a['line']},机场推荐,{a['protocols']}",
+        seo_keywords,
         active="topic",
     )
 
