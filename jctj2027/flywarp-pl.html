@@ -107,9 +107,23 @@
               crossorigin="anonymous"
               async>
       </script>
-      <p class="cmt-tip">评论框加载中……如果一直空白，多半是 utterances 应用还没装到这个仓库，按下面的步骤装一次即可；也可以
+      <p class="cmt-tip" id="cmt-tip">评论框加载中……首次打开可能需要几秒钟。若长时间空白，可展开下方说明检查 utterances 应用是否已安装，或
         <a href="https://github.com/jichangtuijian2027/jichangtuijian2027.github.io/issues" target="_blank" rel="noopener">直接去仓库 Issues 留言</a>。</p>
     </div>
+    <script>
+    (function () {
+      var tip = document.getElementById('cmt-tip');
+      var box = document.getElementById('cmt-embed');
+      function hideTip() { if (tip) tip.style.display = 'none'; }
+      window.addEventListener('message', function (e) {
+        if (e.origin === 'https://utteranc.es') hideTip();
+      });
+      setTimeout(function () {
+        var f = box && box.querySelector('iframe');
+        if (f && f.offsetHeight > 120) hideTip();
+      }, 4000);
+    })();
+    </script>
     <details class="cmt-help">
       <summary>第一次怎么开启评论（仓库所有者操作一次）</summary>
       <ol class="cmt-steps">
