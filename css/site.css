@@ -657,6 +657,63 @@ table.rank a:hover { color: var(--brand); }
   background: rgba(255, 255, 255, 0.06);
 }
 
+/* ---------- 评论 ---------- */
+.cmt-list { list-style: none; margin: 0; padding: 0; }
+
+.cmt {
+  display: flex;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px dashed var(--line);
+}
+.cmt:last-child { border-bottom: 0; }
+
+.cmt-avatar {
+  flex: 0 0 auto;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 15px;
+  color: #04140f;
+  background: linear-gradient(135deg, var(--brand), var(--brand-2));
+}
+
+.cmt-body { min-width: 0; }
+.cmt-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; }
+.cmt-head b { font-size: 14px; color: var(--txt); }
+.cmt-head time { font-size: 12px; color: var(--muted); font-family: var(--mono); }
+.cmt-body p { margin: 6px 0 0; font-size: 14px; color: var(--txt-2); }
+
+.cmt-empty { padding: 14px 0; color: var(--muted); font-size: 13.5px; list-style: none; }
+
+.cmt-more { margin-top: 16px; }
+.cmt-more .btn { font-size: 13.5px; padding: 10px 18px; }
+
+.cmt-embed {
+  margin-top: 4px;
+  padding: 16px;
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--line-strong);
+  background: rgba(255, 255, 255, 0.02);
+  min-height: 120px;
+}
+.cmt-tip { margin: 12px 0 0; font-size: 12.5px; color: var(--muted); }
+
+.cmt-help { margin-top: 16px; font-size: 13.5px; color: var(--txt-2); }
+.cmt-help summary { cursor: pointer; color: var(--brand); }
+.cmt-steps { margin: 10px 0 0; padding-left: 20px; }
+.cmt-steps li { margin: 6px 0; }
+.cmt-help code {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  padding: 1px 5px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.07);
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   margin-top: 40px;
