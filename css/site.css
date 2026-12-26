@@ -844,3 +844,15 @@ table.rank a:hover { color: var(--brand); }
   * { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
 }
+
+.cmt-count-pill {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 10px;
+  border: 1px solid rgba(45, 212, 191, 0.35);
+  border-radius: 999px;
+  color: #5eead4;
+  font-size: 13px;
+  font-weight: 600;
+  vertical-align: middle;
+}
