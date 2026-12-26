@@ -17,9 +17,12 @@ concurrency:
 
 jobs:
   sync:
-    if: github.event_name != 'issue_comment' || github.event.issue.pull_request == null
+    if: >-
+      github.event_name != 'issue_comment' ||
+      (github.event.issue.pull_request == null &&
+       contains(github.event.issue.labels.*.name, 'comment'))
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -29,20 +32,29 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch utterances counts
+      - name: Fetch utterances comments
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-        run: python tools/sync_utterances.py
+        run: python _generator/sync_utterances.py
 
-      - name: Commit updated counts
+      - name: Rebuild static pages
+        env:
+          SITE_OUT: ${{ runner.temp }}/dist
+          LEGACY_DIR: ${{ runner.temp }}/no-legacy
+        run: python _generator/build.py
+
+      - name: Overlay generated files
+        run: cp -a "$RUNNER_TEMP/dist/." ./
+
+      - name: Commit rebuilt pages
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add comments-count.json
+          git add -A
           if git diff --staged --quiet; then
-            echo "comment counts unchanged"
+            echo "no comment changes"
           else
-            git commit -m "chore: sync utterances comment counts"
+            git commit -m "chore: rebuild site with synced utterances comments"
             git push
           fi

@@ -1,0 +1,612 @@
+{
+  "updated": "2026-12-26",
+  "airports": [
+    {
+      "slug": "feiniaoyun",
+      "name": "飞鸟云",
+      "badges": ["一元机场", "备用机"],
+      "price": "¥1 / 月起",
+      "price_num": 1.0,
+      "line": "Hysteria2 直连",
+      "ai": "部分节点可用",
+      "devices": "不限设备",
+      "opened": "2022 年",
+      "regions": "香港、台湾、日本、新加坡、美国",
+      "nodes": "40+",
+      "protocols": "Hysteria2 / Trojan / VLESS",
+      "pay": "支付宝 / 微信",
+      "tg": "https://t.me/feiniaoyunjichang",
+      "clients": "无官方一键客户端（通用订阅）",
+      "coupon": "无",
+      "official": "https://feiniaoyun.xyz/#/register?code=t8yhuYXU",
+      "official_name": "飞鸟云官网",
+      "backups": [],
+      "summary": "12 元一年的“传家宝”，最经典的低价备用机。",
+      "pros": [
+        "年付 12 元给 50GB/月，真正的低价档",
+        "Hysteria2 协议，弱网环境表现好",
+        "不限设备数量、不限网速"
+      ],
+      "cons": [
+        "纯境外直连，晚高峰延迟受所在运营商影响较大",
+        "没有官方一键客户端，需要自己导入订阅"
+      ],
+      "experience": "早几年就在用的一家，后来升级了节点和协议，稳定性比早期好不少。作为备用机很合适，十几块钱买一年，断线的时候不至于干等。",
+      "plans": [
+        ["传家宝", "¥12 / 年", "50GB / 月"],
+        ["传家宝加大版", "¥24 / 年", "100GB / 月"],
+        ["月付版", "¥10 / 月", "200GB / 月"]
+      ]
+    },
+    {
+      "slug": "yuetong",
+      "name": "悦通",
+      "badges": ["谨慎选择", "档位多"],
+      "price": "约 ¥4.2 / 月",
+      "price_num": 4.15,
+      "line": "VLESS + Hysteria2",
+      "ai": "部分套餐支持",
+      "devices": "5 台（普通套餐）",
+      "opened": "2025 年中",
+      "regions": "台湾、日本、韩国、新加坡、美国等 40+ 地区",
+      "nodes": "140+",
+      "protocols": "VLESS / Hysteria2",
+      "pay": "支付宝 / 微信",
+      "tg": "https://t.me/yue_to",
+      "clients": "Windows / macOS / Android / Linux",
+      "coupon": "XMA30",
+      "official": "https://my.yue.to/#/register?code=vPXRF4MR",
+      "official_name": "悦通官网",
+      "backups": [],
+      "summary": "套餐最灵活、节点最多，但口碑和可用率一般，属于“看着香、用着累”。",
+      "pros": [
+        "迷你年付 49.9 元，折合每月约 4.15 元",
+        "提供不限时流量包，用完即止",
+        "节点覆盖 40+ 地区，档位选择多"
+      ],
+      "cons": [
+        "基础套餐限 5 台设备",
+        "节点可用率不算高，晚高峰卡顿、退款规则、客服处理的负面反馈较多",
+        "目前没有足够证据认定跑路，但风险需要自己承担"
+      ],
+      "experience": "套餐设计确实灵活，轻度用户能挑到便宜档。但实测节点可用率一般，晚高峰容易掉速，不建议当唯一主力。",
+      "plans": [
+        ["Mini 迷你年付版", "¥49.9 / 年", "200GB / 月"],
+        ["Air 轻量旗舰版", "¥12.9 / 月", "1000GB / 月"],
+        ["Travel 差旅便携包", "¥19.9 / 一次性", "500GB"]
+      ]
+    },
+    {
+      "slug": "liangxinyun",
+      "name": "良心云",
+      "badges": ["极限性价比", "多设备"],
+      "price": "¥6 / 月",
+      "price_num": 6.0,
+      "line": "公网中转",
+      "ai": "以官网说明为准",
+      "devices": "20 台",
+      "opened": "以官网为准",
+      "regions": "主流地区",
+      "nodes": "以官网为准",
+      "protocols": "以官网说明为准",
+      "pay": "支付宝 / 微信",
+      "tg": "",
+      "clients": "以官网说明为准",
+      "coupon": "关注仓库更新",
+      "official": "https://github.com/jichangtuijian2027/dijiajichang-bijiao",
+      "official_name": "良心云入口说明",
+      "backups": [],
+      "summary": "6 元 1000GB + 20 台设备同时在线，价格表上很难找到对手。",
+      "pros": [
+        "月付 6 元即可享 1000GB/月",
+        "支持 20 台设备同时在线",
+        "适合家庭或小团队合用一个账号"
+      ],
+      "cons": [
+        "低价高流量的机型，晚高峰通常会有波动",
+        "入口与套餐经常调整，务必以官方最新页面为准"
+      ],
+      "experience": "价格属于“看不懂但确实是这个价”的水平，适合当流量池用。稳妥做法是再配一个专线机场当主力。",
+      "plans": [
+        ["月付套餐", "¥6 / 月", "1000GB / 月，20 台设备"]
+      ]
+    },
+    {
+      "slug": "m78xingyun",
+      "name": "M78 星云",
+      "badges": ["送 Emby", "低价"],
+      "price": "¥7.8 / 月",
+      "price_num": 7.8,
+      "line": "三网 BGP 入口",
+      "ai": "全套餐可解锁 ChatGPT",
+      "devices": "不限设备",
+      "opened": "2023 年",
+      "regions": "台湾、日本、新加坡、美国等 20 个地区",
+      "nodes": "40+",
+      "protocols": "Shadowsocks",
+      "pay": "支付宝 / 微信 / USDT",
+      "tg": "https://t.me/M78CheckIn_bot",
+      "clients": "Windows / Android / Mac",
+      "coupon": "season85（季付 85 折）、halfyear82（半年 82 折）、year80（年付 8 折）",
+      "official": "https://www.m78.at/#/register?code=aMqvb66U",
+      "official_name": "M78 星云官网",
+      "backups": [],
+      "summary": "7.8 元起步，三网 BGP 入口最高 2000Mbps，中级套餐还送 Emby 影视库。",
+      "pros": [
+        "三网 BGP 入口，最高 2000Mbps 带宽",
+        "中级及以上套餐赠送 Emby 服务",
+        "7.8 元起步，价格亲民，不限设备"
+      ],
+      "cons": [
+        "仅支持 Shadowsocks 一种协议",
+        "协议单一，对网络环境苛刻的地区表现波动会比较明显"
+      ],
+      "experience": "速度表现亮眼，延迟低，附赠的 Emby 影视库资源挺丰富，日常看片够用。",
+      "plans": [
+        ["轻量套餐", "¥7.8 / 月", "80GB / 月"],
+        ["中级套餐", "¥12.8 / 月", "150GB / 月，含 Emby"],
+        ["超值套餐", "¥22.8 / 月", "300GB / 月，含 Emby"]
+      ]
+    },
+    {
+      "slug": "baokemeng",
+      "name": "宝可梦加速",
+      "badges": ["专线", "新疆可用"],
+      "price": "¥8.8 / 月",
+      "price_num": 8.8,
+      "line": "IEPL / IPLC 专线",
+      "ai": "中级及以上套餐解锁",
+      "devices": "5 台起，高档位不限",
+      "opened": "2024 年",
+      "regions": "香港、台湾、日本、新加坡等 30+ 地区",
+      "nodes": "100+",
+      "protocols": "Trojan / SS / Hysteria2 / VLESS",
+      "pay": "支付宝 / 微信",
+      "tg": "https://t.me/pokemon_love",
+      "clients": "Android / Windows / Mac",
+      "coupon": "9999（新用户首单 9 折）",
+      "official": "https://love.p6m6.com/#/register?code=vhX2d0ox",
+      "official_name": "宝可梦加速官网",
+      "backups": [
+        ["备用官网", "https://love2.p6m6.com/#/register?code=vhX2d0ox"]
+      ],
+      "summary": "少见的“新疆也能用”的专线机场，8.8 元起步，节点数量给得很足。",
+      "pros": [
+        "IEPL / IPLC 专线，稳定性高",
+        "100+ 节点，覆盖 30 多个地区",
+        "新疆等特殊网络环境可用，直连 + 专线双保障",
+        "提供 Android / Windows / Mac 一键客户端"
+      ],
+      "cons": [
+        "入门套餐不包含流媒体和 ChatGPT 解锁",
+        "运营时间不算长，名气相对小"
+      ],
+      "experience": "特殊网络环境的用户用起来比较友好，专线质量可靠。入门档只够日常查资料，看片和用 AI 建议直接上中级。",
+      "plans": [
+        ["入门精灵球", "¥8.8 / 月", "60GB / 月"],
+        ["中级精灵球", "¥19.9 / 月", "180GB / 月"],
+        ["高级精灵球", "¥29.9 / 月", "300GB / 月"]
+      ]
+    },
+    {
+      "slug": "flywarp",
+      "name": "Flywarp 飞梭",
+      "badges": ["IEPL", "第三方订阅"],
+      "price": "¥12 / 月",
+      "price_num": 12.0,
+      "line": "IEPL 专线",
+      "ai": "流媒体与 AI 工具兼容性优秀",
+      "devices": "最多 5 台",
+      "opened": "以官网为准",
+      "regions": "以官网为准（主流地区）",
+      "nodes": "以官网为准",
+      "protocols": "自有客户端 + 通用订阅",
+      "pay": "支付宝 / 微信",
+      "tg": "",
+      "clients": "自有客户端，同时支持 Clash 等第三方订阅",
+      "coupon": "见官网活动",
+      "official": "https://6b8530728f3d9a87.fs100.cc/#/register?code=H5ZBnfrQ",
+      "official_name": "Flywarp 官网",
+      "backups": [],
+      "summary": "小众 IEPL 专线，规模不大但速度和稳定性目前口碑不错，还支持第三方订阅。",
+      "pros": [
+        "IEPL 专线，电信 / 移动 / 联通三网优化，目前稳定又快",
+        "50G 月付 12 元、100G 月付 20 元，价格压得低",
+        "按量付 80 元享 100G 不限时",
+        "流媒体及 AI 工具兼容性好，支持第三方订阅"
+      ],
+      "cons": [
+        "规模小、节点数量有限",
+        "官网入口是一串很长的域名，容易记混，建议收藏"
+      ],
+      "experience": "拿来当主力用了一个多月，晚高峰基本没掉过链子。适合想要专线又不想付 20 元以上的人。",
+      "plans": [
+        ["轻量", "¥12 / 月", "50GB / 月"],
+        ["标准", "¥20 / 月", "100GB / 月"],
+        ["按量包", "¥80 / 一次性", "100GB 不限时"]
+      ]
+    },
+    {
+      "slug": "keleyun",
+      "name": "可乐云",
+      "badges": ["可直连进入", "官方客户端"],
+      "price": "¥12.9 / 月",
+      "price_num": 12.9,
+      "line": "普通线路 + 专线档位",
+      "ai": "以套餐说明为准",
+      "devices": "5 台（专线档不限）",
+      "opened": "以官网为准",
+      "regions": "主流地区",
+      "nodes": "以官网为准",
+      "protocols": "通用订阅 + 官方客户端",
+      "pay": "支付宝 / 微信",
+      "tg": "",
+      "clients": "提供官方客户端",
+      "coupon": "见官网活动",
+      "official": "https://www.lanpanyun.com/jctj/keleyun.html",
+      "official_name": "可乐云入口",
+      "backups": [],
+      "summary": "不用梯子也能打开官网的一家，12.9 元 300G，专线档 22 元不限设备。",
+      "pros": [
+        "官网一般不用梯子就能直接打开，注册即送 1G（1 小时）体验",
+        "月付 12.9 元给 300GB，限 5 台设备",
+        "专线 200GB 月付 22 元，不限设备",
+        "有官方客户端，新手省事"
+      ],
+      "cons": [
+        "免费体验只有 1 小时 / 1G，基本只够验个速",
+        "专线档价格比同类略高"
+      ],
+      "experience": "官网可直连这点对新手很友好，先注册试一小时再决定买不买。日常档够用，需要稳定性再加专线。",
+      "plans": [
+        ["标准月付", "¥12.9 / 月", "300GB / 月，限 5 台设备"],
+        ["专线月付", "¥22 / 月", "200GB / 月，不限设备"]
+      ]
+    },
+    {
+      "slug": "guangnianti",
+      "name": "光年梯",
+      "badges": ["IPLC", "高带宽"],
+      "price": "约 ¥15 / 月",
+      "price_num": 15.0,
+      "line": "IPLC 专线",
+      "ai": "以官网说明为准",
+      "devices": "不限设备",
+      "opened": "以官网为准",
+      "regions": "以官网为准",
+      "nodes": "以官网为准",
+      "protocols": "官方客户端（暂不支持第三方订阅）",
+      "pay": "支付宝 / 微信",
+      "tg": "",
+      "clients": "官方客户端",
+      "coupon": "GNT80（89 元年付套餐除外）",
+      "official": "https://gnt001.gntvipaff.cc/#/?code=QU2sC3wv",
+      "official_name": "光年梯官网",
+      "backups": [],
+      "summary": "IPLC 专线、最高 2.5Gbps 带宽，用券后 110GB 月套餐约 15 元，高峰期表现优秀。",
+      "pros": [
+        "IPLC 专线，整体稳定性和性价比突出",
+        "最高支持 2.5Gbps 带宽，高峰期表现优秀",
+        "不限设备数量、不限速",
+        "官方客户端体验好，适合小白"
+      ],
+      "cons": [
+        "暂不支持 Clash、Shadowrocket 等第三方订阅，只能用官方客户端",
+        "优惠码不适用于 89 元年付套餐"
+      ],
+      "experience": "用券之后 15 元一个月拿到 IPLC，算是今年的价格洼地。代价是被官方客户端绑住，习惯了 Clash 的人要适应一下。",
+      "plans": [
+        ["110GB 月套餐", "约 ¥15 / 月", "使用 GNT80 优惠码后"]
+      ]
+    },
+    {
+      "slug": "xiaohuangya",
+      "name": "小黄鸭",
+      "badges": ["节点多", "可试用"],
+      "price": "¥15 / 月",
+      "price_num": 15.0,
+      "line": "公网隧道中转",
+      "ai": "支持 ChatGPT 等 AI 服务",
+      "devices": "不限设备",
+      "opened": "2023 年",
+      "regions": "香港、日本、台湾、新加坡、美国、韩国及欧洲等 28 个地区",
+      "nodes": "约 75 个",
+      "protocols": "VLESS / Reality / AnyTLS",
+      "pay": "支付宝 / 微信",
+      "tg": "",
+      "clients": "Windows / Android / Mac，iOS 用第三方客户端",
+      "coupon": "见官网活动",
+      "official": "https://sites.google.com/view/lanpangyunjichang/",
+      "official_name": "小黄鸭入口",
+      "backups": [],
+      "summary": "价格亲民的中转机，覆盖 28 个地区，港日新美等常用节点有基础。",
+      "pros": [
+        "套餐价格便宜，月付门槛不高",
+        "节点覆盖 28 个国家和地区，常用地区都有",
+        "支持 Netflix、Disney+、YouTube 及 ChatGPT 等 AI 服务",
+        "提供多平台客户端，新用户有 1 天 2GB 试用"
+      ],
+      "cons": [
+        "主要是公网中转，并非全线 IPLC / IEPL，高峰会有波动",
+        "节点多不等于每个地区都好用，冷门线路要实测",
+        "团队在北美，客服有时差",
+        "历史上出现过入口与线路故障，2026 年也有协议调整，旧客户端要更新"
+      ],
+      "experience": "定位就是便宜、覆盖广、当备用或轻度主力。港日新美几个常用节点值得关注，但公开测速不代表所有人体验，自己试一天再说。",
+      "plans": [
+        ["鸭宝宝", "¥15 / 月", "150GB / 月"],
+        ["Basic", "¥17 / 月", "100GB / 月"],
+        ["可达鸭", "¥35 / 月", "400GB / 月"],
+        ["唐老鸭", "¥75 / 月", "1000GB / 月"],
+        ["迷你鸭", "¥77 / 年", "月流量以官网为准"]
+      ]
+    },
+    {
+      "slug": "jisuyun",
+      "name": "极速云",
+      "badges": ["年付划算", "长期使用"],
+      "price": "¥16 / 月起",
+      "price_num": 16.0,
+      "line": "公网线路",
+      "ai": "以官网说明为准",
+      "devices": "以官网说明为准",
+      "opened": "以官网为准",
+      "regions": "主流地区",
+      "nodes": "以官网为准",
+      "protocols": "以官网说明为准",
+      "pay": "支付宝 / 微信",
+      "tg": "",
+      "clients": "以官网说明为准",
+      "coupon": "见官网活动",
+      "official": "https://qa.slnioaykrfm.com:8888/#/register?code=COJehQsA",
+      "official_name": "极速云官网",
+      "backups": [],
+      "summary": "年付 118 元给 1000GB/月，适合打算长期每天用的人。",
+      "pros": [
+        "每月 1000GB 年付只要 118 元",
+        "月付 16 元起，短期试水成本低"
+      ],
+      "cons": [
+        "公开资料较少，节点与客户端细节以官网为准",
+        "官网端口比较特殊（8888），部分网络环境下需要多试几次"
+      ],
+      "experience": "价格、速度综合表现不错，适合当长期日常机。先月付跑一两周，稳定了再转年付比较稳。",
+      "plans": [
+        ["月付", "¥16 / 月起", "档位以官网为准"],
+        ["年付", "¥118 / 年", "1000GB / 月"]
+      ]
+    },
+    {
+      "slug": "wuguijiasu",
+      "name": "乌龟加速",
+      "badges": ["IEPL", "不限时流量包"],
+      "price": "¥18 / 月",
+      "price_num": 18.0,
+      "line": "IEPL 专线",
+      "ai": "全平台流媒体解锁",
+      "devices": "不限设备",
+      "opened": "2025 年",
+      "regions": "新加坡、香港",
+      "nodes": "20+",
+      "protocols": "Hysteria2",
+      "pay": "支付宝 / 微信 / USDT",
+      "tg": "https://t.me/wgjsq_bot",
+      "clients": "无官方一键客户端（通用订阅）",
+      "coupon": "ABING888（全场 8 折）",
+      "official": "https://wuguijiasu.com/#/login?code=UOpm40Ge",
+      "official_name": "乌龟加速官网",
+      "backups": [
+        ["备用入口", "https://wugui11ms.cc/#/login?code=UOpm40Ge"]
+      ],
+      "summary": "全系 IEPL 专线、送 Emby，主打大容量不限时流量包，适合囤货。",
+      "pros": [
+        "全系标配 IEPL 专线",
+        "赠送 EMBY 影视库",
+        "提供超大容量不限时流量包，一次买断慢慢用"
+      ],
+      "cons": [
+        "节点地区少，只有新加坡和香港为主",
+        "没有官方一键客户端"
+      ],
+      "experience": "不限时流量包非常适合备用囤货，配合专线质量，当主力或备用都称职。地区少意味着冷门地区需求满足不了。",
+      "plans": [
+        ["Mini", "¥18 / 月", "200GB / 月"],
+        ["Pro", "¥38 / 月", "500GB / 月"],
+        ["Max", "¥358 / 一次性", "3000GB 不限时"]
+      ]
+    },
+    {
+      "slug": "wangjikuaiche",
+      "name": "网际快车",
+      "badges": ["流量王", "全平台"],
+      "price": "¥20 / 月（1800G）",
+      "price_num": 20.0,
+      "line": "非专线",
+      "ai": "全平台解锁",
+      "devices": "不限设备",
+      "opened": "以官网为准",
+      "regions": "主流地区及日本、台湾家宽、美国、英国、奥地利、德国、意大利、巴西、哈萨克斯坦",
+      "nodes": "50 个左右",
+      "protocols": "通用订阅 + 软路由支持",
+      "pay": "支付宝 / 微信",
+      "tg": "https://t.me/wjkc66",
+      "clients": "有一键客户端“快车 VPN”",
+      "coupon": "无",
+      "official": "https://uexrnb.xn--66tw07h.com",
+      "official_name": "网际快车官网",
+      "backups": [
+        ["备用入口", "https://d5.xn--66tw07h.com/?c=UEXRNB"]
+      ],
+      "summary": "28 元 1800G，流量给得最猛的一家，4K 秒开、流媒体和 AI 全解锁。",
+      "pros": [
+        "日享套餐 28 元有 1800G 流量，性价比极高",
+        "4K 视频秒开，支持流媒体和 ChatGPT 解锁",
+        "不限设备，支持通用订阅和软路由",
+        "注册送 5GB 体验流量"
+      ],
+      "cons": [
+        "开业时间不悠久，名气不大，容易和同名下载软件搞混",
+        "偶尔超时，需要等修复",
+        "入口域名经常变动，务必用备用地址"
+      ],
+      "experience": "流量给得很足，日常查资料看视频完全够用。相比外面“万人骑”的一元机场，网际快车还是很值的。",
+      "plans": [
+        ["日享套餐", "¥28 / 月", "1800GB / 月，每日上限 60G"],
+        ["入门套餐", "¥6.8", "20GB"],
+        ["不限时套餐", "¥24", "100GB 不限时"]
+      ]
+    },
+    {
+      "slug": "edgenova",
+      "name": "edgenova",
+      "badges": ["IEPL", "AI 全解锁"],
+      "price": "¥20 / 月",
+      "price_num": 20.0,
+      "line": "IEPL 专线",
+      "ai": "全平台解锁",
+      "devices": "以官网说明为准",
+      "opened": "以官网为准",
+      "regions": "主流地区",
+      "nodes": "以官网为准",
+      "protocols": "以官网说明为准",
+      "pay": "支付宝 / 微信",
+      "tg": "",
+      "clients": "以官网说明为准",
+      "coupon": "见官网活动",
+      "official": "https://sadxzc03.ztymforedge.lol/#/register?code=k9vWzAun",
+      "official_name": "edgenova 官网",
+      "backups": [],
+      "summary": "20 元档的全能型 IEPL 专线，AI 全平台解锁，是主力机的稳妥选项。",
+      "pros": [
+        "IEPL 专线，稳定性有保障",
+        "AI 服务全平台解锁",
+        "20 元月付在专线里属于低位"
+      ],
+      "cons": [
+        "公开资料少，节点与套餐细节以官网为准",
+        "域名较长，建议直接收藏"
+      ],
+      "experience": "定位很清晰：不加花样，专线 + AI 解锁。适合只想稳定用 ChatGPT、Claude 的人。",
+      "plans": [
+        ["月付套餐", "¥20 / 月", "档位以官网为准"]
+      ]
+    },
+    {
+      "slug": "hongxingyun",
+      "name": "红杏云",
+      "badges": ["IEPL", "原生住宅"],
+      "price": "¥20 / 月",
+      "price_num": 20.0,
+      "line": "IEPL 专线 + 原生住宅 IP",
+      "ai": "全平台解锁，附赠 Emby",
+      "devices": "不限设备",
+      "opened": "2023 年",
+      "regions": "香港、台湾、日本、新加坡、美国等",
+      "nodes": "50+",
+      "protocols": "VLESS / Hysteria2 / AnyTLS",
+      "pay": "支付宝 / 微信 / USDT",
+      "tg": "https://t.me/Hongxingyun_bot",
+      "clients": "Windows / Mac / Android / iOS / 软路由",
+      "coupon": "ABING888（全场 8 折）",
+      "official": "https://hxlove21s.cc/web/#/login?code=B6PcC2tf",
+      "official_name": "红杏云官网",
+      "backups": [
+        ["备用地址", "https://hxlove22s.cc/web/#/login?code=B6PcC2tf"],
+        ["备用地址 2", "https://hxlove23s.cc/web/#/login?code=B6PcC2tf"]
+      ],
+      "summary": "IEPL 专线 + 移动骨干接入，流媒体和 AI 解锁到位，是主力机的第一梯队。",
+      "pros": [
+        "IEPL 专线 + 移动骨干接入，晚高峰稳定",
+        "流媒体与 ChatGPT 解锁好，还附赠 EMBY",
+        "节点数量多，可用率高",
+        "全平台一键客户端，含软路由"
+      ],
+      "cons": [
+        "起步价 20 元偏高",
+        "入口域名更换比较频繁，要留好备用地址"
+      ],
+      "experience": "一分钱一分货，客服响应也及时。近期恢复了原生家宽节点，晚高峰体感明显比中转机强。",
+      "plans": [
+        ["轻量包月", "¥20 / 月", "200GB / 月"],
+        ["冲浪包月", "¥40 / 月", "500GB / 月"],
+        ["高级不限时", "¥388 / 一次性", "3000GB"]
+      ]
+    },
+    {
+      "slug": "sujie",
+      "name": "速界",
+      "badges": ["新机场", "真专线"],
+      "price": "¥20 / 月",
+      "price_num": 20.0,
+      "line": "真 IEPL 内网专线",
+      "ai": "稳定全球 AI 支持",
+      "devices": "不限设备",
+      "opened": "2026 年 2 月",
+      "regions": "全球主流地区",
+      "nodes": "40+",
+      "protocols": "Shadowsocks / V2Ray / Trojan",
+      "pay": "微信 / 支付宝",
+      "tg": "",
+      "clients": "Android / Windows / macOS / TV，支持软路由",
+      "coupon": "sujie888",
+      "official": "https://trevona.speed-world.cc/#/register?code=EwBOivKu",
+      "official_name": "速界官网",
+      "backups": [],
+      "summary": "2026 年 2 月新开，主打“真 IEPL 内网专线”，2 元试用是最大的诚意。",
+      "pros": [
+        "全程物理隔离的 IEPL 内网专线，晚高峰依然能跑满带宽",
+        "全球智能接入点，自动优选最低延迟入口",
+        "全节点 TLS 加密，宣称无日志",
+        "提供 Windows / macOS / Android / TV 客户端，支持软路由一键导入"
+      ],
+      "cons": [
+        "没有 TG 交流群，售后渠道相对单一",
+        "不提供通用订阅",
+        "开业不到一年，长期稳定性还有待观察"
+      ],
+      "experience": "客户端做得比较完善，小白上手很快。先用 2 元试用跑几天晚高峰再买月付，风险最低。",
+      "plans": [
+        ["月付（券后）", "¥20 / 月", "120GB / 月"],
+        ["试用套餐", "¥2", "短期体验"],
+        ["年付体验包", "¥90 / 年", "每月 50G，折后约 6 元 / 月"]
+      ]
+    },
+    {
+      "slug": "maoyun",
+      "name": "Maoyun",
+      "badges": ["可直连进入", "先试后买"],
+      "price": "¥20 / 月",
+      "price_num": 20.0,
+      "line": "普通线路",
+      "ai": "以官网说明为准",
+      "devices": "20 元以下月付限 1 台",
+      "opened": "以官网为准",
+      "regions": "以官网为准",
+      "nodes": "节点较多",
+      "protocols": "以官网说明为准",
+      "pay": "支付宝 / 微信",
+      "tg": "",
+      "clients": "以官网说明为准",
+      "coupon": "通过邀请链接注册可获 1 天 10G 试用",
+      "official": "https://www.maoyun.org/index.php#/register?code=IpBBIGVK",
+      "official_name": "Maoyun 官网",
+      "backups": [],
+      "summary": "官网不用梯子就能打开，注册送 1 天 10G，节点多、测速尚可，适合先试后买。",
+      "pros": [
+        "官网一般可直连进入，通过链接注册可获 1 天 10G 试用",
+        "节点较多，测速表现尚可",
+        "不限时流量包便宜：100G / 35 元、300G / 50 元"
+      ],
+      "cons": [
+        "低于 20 元的月付套餐限 1 台设备",
+        "试用只有 1 天，重度使用前建议再观察晚高峰"
+      ],
+      "experience": "试用给得大方，1 天 10G 足够判断晚高峰表现。适合当第二个备用机，主设备限制是个坎。",
+      "plans": [
+        ["不限时流量包", "¥35", "100GB"],
+        ["不限时流量包", "¥50", "300GB"],
+        ["月付套餐", "低于 ¥20", "限 1 台设备"]
+      ]
+    }
+  ]
+}

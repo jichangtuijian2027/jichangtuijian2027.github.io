@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>悦通 用户评论 · 真实使用体验 - 2026-2027 机场大盘点</title>
-<meta name="description" content="悦通 用户评论区：已有 2 条真实使用反馈，用 GitHub 账号即可发表评论，附机场价格与线路信息。">
+<meta name="description" content="悦通 用户评论区：站内精选 2 条、GitHub 讨论 0 条，用 GitHub 账号即可发表评论，附机场价格与线路信息。">
 <meta name="keywords" content="悦通评论,用户评价,机场体验,VLESS + Hysteria2">
 <meta name="theme-color" content="#060a12">
 <link rel="icon" href="/img/fluid.png">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="机场推荐 2027">
 <meta property="og:title" content="悦通 用户评论 · 真实使用体验 - 2026-2027 机场大盘点">
-<meta property="og:description" content="悦通 用户评论区：已有 2 条真实使用反馈，用 GitHub 账号即可发表评论，附机场价格与线路信息。">
+<meta property="og:description" content="悦通 用户评论区：站内精选 2 条、GitHub 讨论 0 条，用 GitHub 账号即可发表评论，附机场价格与线路信息。">
 <meta property="og:url" content="https://jichangtuijian2027.github.io/jctj2027/yuetong-pl.html">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/css/site.css">
@@ -73,11 +73,7 @@
   </div>
 
   <div class="panel">
-    <h2>全部评论（<span data-comment-total="yuetong" data-seed="2">2</span> 条）</h2>
-    <p class="muted" style="margin:-6px 0 14px;font-size:12.5px">
-      含站内精选 2 条；GitHub 真实评论 <span data-gh-count="yuetong">0</span> 条，
-      由系统自动同步，最新内容以下方 GitHub 评论框为准。
-    </p>
+    <h2>站内精选评论（2）</h2>
     <ul class="cmt-list">
       <li class="cmt">
         <span class="cmt-avatar">Z</span>
@@ -96,36 +92,58 @@
     </ul>
   </div>
 
-  <div class="panel" id="write">
-    <h2>写评论</h2>
-    <p class="muted" style="margin:-4px 0 16px;font-size:13.5px">
-      点下面的「Sign in with GitHub」用 GitHub 账号登录即可发表，评论会同步到这个仓库的 Issue 里，不需要注册新账号。
-      第一次使用需要仓库所有者安装一次 utterances 应用（下方有说明）。
+  <div class="panel">
+    <h2>GitHub 讨论（0）</h2>
+    <p class="muted" style="margin:-6px 0 14px;font-size:12.5px">
+      来自 GitHub Issue 的真实评论，由 Actions 自动拉取并重建本页；
+      发表后约 1 分钟显示在这里。
     </p>
-    <div class="cmt-embed" id="cmt-embed">
-      <script src="https://utteranc.es/client.js"
-              repo="jichangtuijian2027/jichangtuijian2027.github.io"
-              issue-term="pathname"
-              label="comment"
-              theme="github-dark"
-              crossorigin="anonymous"
-              async>
-      </script>
-      <p class="cmt-tip" id="cmt-tip">评论框加载中……首次打开可能需要几秒钟。若长时间空白，可展开下方说明检查 utterances 应用是否已安装，或
-        <a href="https://github.com/jichangtuijian2027/jichangtuijian2027.github.io/issues" target="_blank" rel="noopener">直接去仓库 Issues 留言</a>。</p>
-    </div>
+    <ul class="cmt-list"><li class="cmt-empty">还没有 GitHub 讨论，展开下方评论框写第一条。</li>
+    </ul>
+  </div>
+
+  <div class="panel">
+    <details class="cmt-write" id="write">
+      <summary>用 GitHub 账号写评论 / 回复（展开评论框）</summary>
+      <p class="muted" style="margin:14px 0 12px;font-size:13.5px">
+        点「Sign in with GitHub」授权后即可发表，评论同步到本仓库 Issue，无需注册新账号。
+        第一次使用需仓库所有者安装一次 utterances（下方有说明）。
+      </p>
+      <div class="cmt-embed" id="cmt-embed">
+        <p class="cmt-tip" id="cmt-tip">展开后加载评论框；若长时间空白，可查看下方安装说明，或
+          <a href="https://github.com/jichangtuijian2027/jichangtuijian2027.github.io/issues" target="_blank" rel="noopener">直接去仓库 Issues 留言</a>。</p>
+      </div>
+    </details>
     <script>
     (function () {
-      var tip = document.getElementById('cmt-tip');
+      var d = document.getElementById('write');
       var box = document.getElementById('cmt-embed');
+      var tip = document.getElementById('cmt-tip');
+      var loaded = false;
       function hideTip() { if (tip) tip.style.display = 'none'; }
-      window.addEventListener('message', function (e) {
-        if (e.origin === 'https://utteranc.es') hideTip();
-      });
-      setTimeout(function () {
-        var f = box && box.querySelector('iframe');
-        if (f && f.offsetHeight > 120) hideTip();
-      }, 4000);
+      function loadUtterances() {
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.src = 'https://utteranc.es/client.js';
+        s.async = true;
+        s.setAttribute('repo', 'jichangtuijian2027/jichangtuijian2027.github.io');
+        s.setAttribute('issue-term', 'pathname');
+        s.setAttribute('label', 'comment');
+        s.setAttribute('theme', 'github-dark');
+        s.setAttribute('crossorigin', 'anonymous');
+        box.appendChild(s);
+        window.addEventListener('message', function (e) {
+          if (e.origin === 'https://utteranc.es') hideTip();
+        });
+        setTimeout(function () {
+          var f = box.querySelector('iframe');
+          if (f && f.offsetHeight > 120) hideTip();
+        }, 5000);
+      }
+      if (location.hash === '#write') d.open = true;
+      if (d.open) loadUtterances();
+      d.addEventListener('toggle', function () { if (d.open) loadUtterances(); });
     })();
     </script>
     <details class="cmt-help">
@@ -133,11 +151,8 @@
       <ol class="cmt-steps">
         <li>打开 <a href="https://github.com/apps/utterances" target="_blank" rel="noopener">github.com/apps/utterances</a>，点 Install。</li>
         <li>选择账号 <b>jichangtuijian2027</b>，只勾选仓库 <b>jichangtuijian2027.github.io</b>，确认安装。</li>
-        <li>回到本页刷新，评论框出现即可；首次发评论会自动在该仓库建一个带 <code>comment</code> 标签的 Issue。</li>
+        <li>回到本页展开评论框即可；首次发评论会自动在该仓库建一个带 <code>comment</code> 标签的 Issue。</li>
       </ol>
-      <p class="muted" style="font-size:13px;margin:10px 0 0">
-        也可以换成 giscus（走 Discussions）：把本页的 script 块替换成 giscus 代码即可，页面其他部分不用改。
-      </p>
     </details>
   </div>
 
@@ -179,7 +194,6 @@
 </footer>
 <script src="/js/search-index.js"></script>
 <script src="/js/site-search.js" defer></script>
-<script src="/js/comments-count.js" defer></script>
 
 </body>
 </html>
