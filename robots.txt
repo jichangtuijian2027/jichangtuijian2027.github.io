@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jichangtuijian2027.github.io/sitemap.xml
