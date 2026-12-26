@@ -79,17 +79,30 @@ def main():
             "url": issue["html_url"],
         })
 
+    comments = {slug: {"count": v["count"], "issues": v["issues"]}
+                for slug, v in sorted(counts.items())}
+    target = out_path()
+
+    # 计数没变化时不重写文件，避免 updated 时间戳造成空提交
+    if target.exists():
+        try:
+            old = json.loads(target.read_text(encoding="utf-8"))
+            if old.get("comments") == comments:
+                total = sum(v["count"] for v in comments.values())
+                print(f"unchanged: {len(comments)} pages, {total} comments")
+                return
+        except (json.JSONDecodeError, OSError):
+            pass
+
     data = {
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "repo": REPO,
-        "comments": {slug: {"count": v["count"], "issues": v["issues"]}
-                     for slug, v in sorted(counts.items())},
+        "comments": comments,
     }
-    target = out_path()
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-    total = sum(v["count"] for v in data["comments"].values())
-    print(f"synced {len(data['comments'])} pages, {total} comments -> {target}")
+    total = sum(v["count"] for v in comments.values())
+    print(f"synced {len(comments)} pages, {total} comments -> {target}")
 
 
 if __name__ == "__main__":
