@@ -56,18 +56,20 @@ TAGS = [
     ("yiyuan", "一元机场", "月付一块到几块的极限低价档，适合当备用机。", ["feiniaoyun", "liangxinyun"]),
     ("zhuanxian", "专线机场", "IEPL / IPLC 专线机型，晚高峰稳定性最好。", ["baokemeng", "flywarp", "guangnianti", "wuguijiasu", "edgenova", "hongxingyun", "sujie"]),
     ("iepl", "IEPL 专线", "走内网专线、避开公网拥堵的机型。", ["baokemeng", "flywarp", "wuguijiasu", "edgenova", "hongxingyun", "sujie"]),
-    ("daliuliang", "大流量", "流量给得足，适合看片与家庭合用。", ["wangjikuaiche", "liangxinyun", "jisuyun", "xiaohuangya", "hongxingyun"]),
-    ("ai", "AI 解锁", "写明支持 ChatGPT / Claude 等 AI 服务的机型。", ["m78xingyun", "hongxingyun", "edgenova", "sujie", "wangjikuaiche", "xiaohuangya"]),
-    ("dijia", "低价机场", "月付折算 10 元以内，先试水再决定。", ["feiniaoyun", "yuetong", "liangxinyun", "m78xingyun", "baokemeng"]),
+    ("daliuliang", "大流量", "流量给得足，适合看片与家庭合用。", ["wangjikuaiche", "liangxinyun", "jisuyun", "xiaohuangya", "hongxingyun", "beibeiyun"]),
+    ("ai", "AI 解锁", "写明支持 ChatGPT / Claude 等 AI 服务的机型。", ["m78xingyun", "hongxingyun", "edgenova", "sujie", "wangjikuaiche", "xiaohuangya", "beibeiyun"]),
+    ("dijia", "低价机场", "月付折算 10 元以内，先试水再决定。", ["feiniaoyun", "liangxinyun", "m78xingyun", "baokemeng"]),
     ("emby", "送 Emby", "附带影视库的机型，看片党优先。", ["m78xingyun", "wuguijiasu", "hongxingyun"]),
     ("buxianshebei", "不限设备", "不限制同时在线设备数量。", ["feiniaoyun", "m78xingyun", "guangnianti", "xiaohuangya", "wuguijiasu", "wangjikuaiche", "hongxingyun", "sujie"]),
-    ("beiyong", "备用机", "适合当第二个机场，断线时救急。", ["feiniaoyun", "liangxinyun", "maoyun", "yuetong"]),
-    ("hysteria2", "Hysteria2 协议", "弱网环境下表现更好的协议机型。", ["feiniaoyun", "yuetong", "wuguijiasu", "baokemeng", "hongxingyun"]),
-    ("xianggang", "香港节点", "带香港节点的机型。", ["feiniaoyun", "baokemeng", "wuguijiasu", "hongxingyun", "xiaohuangya"]),
-    ("xinjichang", "新机场", "开业时间不长、长期稳定性还要观察的机型。", ["sujie", "yuetong", "wuguijiasu"]),
+    ("beiyong", "备用机", "适合当第二个机场，断线时救急。", ["feiniaoyun", "liangxinyun", "maoyun"]),
+    ("hysteria2", "Hysteria2 协议", "弱网环境下表现更好的协议机型。", ["feiniaoyun", "wuguijiasu", "baokemeng", "hongxingyun"]),
+    ("xianggang", "香港节点", "带香港节点的机型。", ["feiniaoyun", "baokemeng", "wuguijiasu", "hongxingyun", "xiaohuangya", "beibeiyun"]),
+    ("xinjichang", "新机场", "开业时间不长、长期稳定性还要观察的机型。", ["sujie", "wuguijiasu"]),
 ]
 
 BY_SLUG = {a["slug"]: a for a in AIRPORTS}
+
+YEAR_TOP3 = ["baokemeng", "keleyun", "wangjikuaiche"]
 
 COMMENTS_FILE = BUILD / "comments.json"
 COMMENTS = {}
@@ -327,7 +329,7 @@ def card(a, rank=None, show_price=True):
 # --------------------------------------------------------------------------
 def build_home():
     ordered = sorted(AIRPORTS, key=lambda x: x["price_num"])
-    top3 = ordered[:3]
+    top3 = [BY_SLUG[s] for s in YEAR_TOP3 if s in BY_SLUG]
     podium = "".join(
         f"""
       <article class="podium-card">
@@ -370,7 +372,7 @@ def build_home():
   <div class="wrap">
     <div class="section-head">
       <h2>这一年的前三名</h2>
-      <p>按“月付折算价”从低到高排的前三位，但便宜不等于适合你，点进去看缺点那一栏再决定。</p>
+      <p>综合线路稳定性、流量套餐、口碑与性价比选出的三家：宝可梦加速、可乐云、网际快车。点进去看缺点和套餐再决定。</p>
     </div>
     <div class="podium">{podium}
     </div>
@@ -419,10 +421,11 @@ def build_home():
     </div>
     <div class="panel">
       <ul class="pros" style="list-style:none">
+        <li>2026-12-26：新增贝贝云套餐与使用须知；年度前三调整为宝可梦加速、可乐云、网际快车。</li>
         <li>2026-12-26：整站改版为纯静态设计，新增 <a href="/jctj2027/">机场专题</a> 与站内搜索，重排价格榜，剔除 Mitce 相关介绍。</li>
         <li>2026-09-07：移除杜卡迪，增加网际快车，同步更新机场最新稳定入口。</li>
         <li>2026-06-24：新增“一般不用梯子可直接进入的机场”版块，清理失效条目。</li>
-        <li>2026-04-23：更新悦通、M78 星云优惠码与红杏云信息。</li>
+        <li>2026-04-23：更新 M78 星云优惠码与红杏云信息。</li>
         <li>2026-04-15：全新发布 2026 年性价比机场推荐指南。</li>
       </ul>
     </div>
@@ -498,6 +501,8 @@ def build_topic():
                 continue
             seen.add(a["slug"])
             uniq.append(a)
+        if not uniq:
+            continue
         cards = "".join(card(a) for a in uniq)
         group_html += f"""
     <section class="section" id="{gid}">
@@ -556,7 +561,7 @@ def build_topic():
         </tbody>
       </table>
     </div>
-    <p class="muted" style="font-size:12.5px;margin-top:12px">共 {len(AIRPORTS)} 家，已剔除 Mitce；悦通保留但标注“谨慎选择”。</p>
+    <p class="muted" style="font-size:12.5px;margin-top:12px">共 {len(AIRPORTS)} 家，已剔除 Mitce；套餐、价格与使用限制以各机场官网实时页面为准。</p>
   </div>
 </section>
 {group_html}
@@ -663,6 +668,17 @@ def build_detail(a, idx):
     plans = "".join(
         f"<tr><td>{esc(n)}</td><td>{esc(p)}</td><td>{esc(note)}</td></tr>" for n, p, note in a["plans"]
     )
+    notes = a.get("notes", [])
+    notes_items = "".join(f"<li>{esc(x)}</li>" for x in notes)
+    notes_html = (
+        f"""
+  <div class="panel">
+    <h2>购买与使用须知</h2>
+    <ul class="pros">{notes_items}</ul>
+  </div>"""
+        if notes
+        else ""
+    )
 
     backup_btns = "".join(
         f'<a class="btn btn-ghost" href="{esc(u)}" target="_blank" rel="nofollow noopener">{esc(n)}</a>'
@@ -713,6 +729,7 @@ def build_detail(a, idx):
     <h2>使用体验</h2>
     <p class="verdict">{esc(a['experience'])}</p>
   </div>
+{notes_html}
 {comments_panel(a)}
 
   <div class="panel">
