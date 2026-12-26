@@ -1,5 +1,24 @@
 {
-  "updated": "2026-12-26T09:22:54Z",
+  "updated": "2026-12-26T10:16:26Z",
   "repo": "jichangtuijian2027/jichangtuijian2027.github.io",
-  "pages": {}
+  "pages": {
+    "beibeiyun": {
+      "count": 1,
+      "issues": [
+        {
+          "number": 2,
+          "url": "https://github.com/jichangtuijian2027/jichangtuijian2027.github.io/issues/2"
+        }
+      ],
+      "comments": [
+        {
+          "id": 8090573456,
+          "user": "jichangtuijian2027",
+          "time": "2026-12-26T10:16:13Z",
+          "text": "半年价格129，最低月付差不多是20元，价格是中等偏上水平。等我用了再给大家谈使用体验。",
+          "url": "https://github.com/jichangtuijian2027/jichangtuijian2027.github.io/issues/2#issuecomment-8090573456"
+        }
+      ]
+    }
+  }
 }
