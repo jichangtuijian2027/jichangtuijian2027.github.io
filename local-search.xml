@@ -1,20 +1,173 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
-  
-  
-  
   <entry>
-    <title>Hello World</title>
-    <link href="/2026/06/09/hello-world/"/>
-    <url>/2026/06/09/hello-world/</url>
-    
-    <content type="html"><![CDATA[<p>Welcome to Hexo! This is your very first post. Check documentation for more info. If you get any problems when using Hexo, you can find the answer in troubleshooting or you can ask me on GitHub.</p><h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">$ hexo new <span class="hljs-string">&quot;My New Post&quot;</span><br></code></pre></td></tr></table></figure><p>More info: Writing</p><h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">$ hexo server<br></code></pre></td></tr></table></figure><p>More info: Server</p><h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">$ hexo generate<br></code></pre></td></tr></table></figure><p>More info: Generating</p><h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">$ hexo deploy<br></code></pre></td></tr></table></figure><p>More info: Deployment</p>]]></content>
-    
-    
-    
+    <title>首页 · 2026-2027 性价比机场大盘点</title>
+    <url>/</url>
+    <content type="html"><![CDATA[整站入口：前三名、全部机场卡片、按需求挑选与更新日志。]]></content>
   </entry>
-  
-  
-  
-  
+  <entry>
+    <title>机场专题 · 价格总榜</title>
+    <url>/jctj2027/</url>
+    <content type="html"><![CDATA[全部机场按月付折算排序的总榜，含低价备用机、专线主力机、大流量与不限时分组。]]></content>
+  </entry>
+  <entry>
+    <title>分类 · 机场比较</title>
+    <url>/categories/</url>
+    <content type="html"><![CDATA[按流量计费机场与超便宜机场两组列表。]]></content>
+  </entry>
+  <entry>
+    <title>标签</title>
+    <url>/tags/</url>
+    <content type="html"><![CDATA[按线路、协议、价格与用途划分的机场标签。]]></content>
+  </entry>
+  <entry>
+    <title>站点地图</title>
+    <url>/archives/</url>
+    <content type="html"><![CDATA[全站页面清单与 sitemap.xml 入口。]]></content>
+  </entry>
+  <entry>
+    <title>友情链接</title>
+    <url>/links/</url>
+    <content type="html"><![CDATA[同类机场推荐站点。]]></content>
+  </entry>
+  <entry>
+    <title>标签 · 一元机场</title>
+    <url>/tags/yiyuan/</url>
+    <content type="html"><![CDATA[月付一块到几块的极限低价档，适合当备用机。]]></content>
+  </entry>
+  <entry>
+    <title>标签 · 专线机场</title>
+    <url>/tags/zhuanxian/</url>
+    <content type="html"><![CDATA[IEPL / IPLC 专线机型，晚高峰稳定性最好。]]></content>
+  </entry>
+  <entry>
+    <title>标签 · IEPL 专线</title>
+    <url>/tags/iepl/</url>
+    <content type="html"><![CDATA[走内网专线、避开公网拥堵的机型。]]></content>
+  </entry>
+  <entry>
+    <title>标签 · 大流量</title>
+    <url>/tags/daliuliang/</url>
+    <content type="html"><![CDATA[流量给得足，适合看片与家庭合用。]]></content>
+  </entry>
+  <entry>
+    <title>标签 · AI 解锁</title>
+    <url>/tags/ai/</url>
+    <content type="html"><![CDATA[写明支持 ChatGPT / Claude 等 AI 服务的机型。]]></content>
+  </entry>
+  <entry>
+    <title>标签 · 低价机场</title>
+    <url>/tags/dijia/</url>
+    <content type="html"><![CDATA[月付折算 10 元以内，先试水再决定。]]></content>
+  </entry>
+  <entry>
+    <title>标签 · 送 Emby</title>
+    <url>/tags/emby/</url>
+    <content type="html"><![CDATA[附带影视库的机型，看片党优先。]]></content>
+  </entry>
+  <entry>
+    <title>标签 · 不限设备</title>
+    <url>/tags/buxianshebei/</url>
+    <content type="html"><![CDATA[不限制同时在线设备数量。]]></content>
+  </entry>
+  <entry>
+    <title>标签 · 备用机</title>
+    <url>/tags/beiyong/</url>
+    <content type="html"><![CDATA[适合当第二个机场，断线时救急。]]></content>
+  </entry>
+  <entry>
+    <title>标签 · Hysteria2 协议</title>
+    <url>/tags/hysteria2/</url>
+    <content type="html"><![CDATA[弱网环境下表现更好的协议机型。]]></content>
+  </entry>
+  <entry>
+    <title>标签 · 香港节点</title>
+    <url>/tags/xianggang/</url>
+    <content type="html"><![CDATA[带香港节点的机型。]]></content>
+  </entry>
+  <entry>
+    <title>标签 · 新机场</title>
+    <url>/tags/xinjichang/</url>
+    <content type="html"><![CDATA[开业时间不长、长期稳定性还要观察的机型。]]></content>
+  </entry>
+  <entry>
+    <title>飞鸟云 · ¥1 / 月起</title>
+    <url>/jctj2027/feiniaoyun.html</url>
+    <content type="html"><![CDATA[12 元一年的“传家宝”，最经典的低价备用机。]]></content>
+  </entry>
+  <entry>
+    <title>悦通 · 约 ¥4.2 / 月</title>
+    <url>/jctj2027/yuetong.html</url>
+    <content type="html"><![CDATA[套餐最灵活、节点最多，但口碑和可用率一般，属于“看着香、用着累”。]]></content>
+  </entry>
+  <entry>
+    <title>良心云 · ¥6 / 月</title>
+    <url>/jctj2027/liangxinyun.html</url>
+    <content type="html"><![CDATA[6 元 1000GB + 20 台设备同时在线，价格表上很难找到对手。]]></content>
+  </entry>
+  <entry>
+    <title>M78 星云 · ¥7.8 / 月</title>
+    <url>/jctj2027/m78xingyun.html</url>
+    <content type="html"><![CDATA[7.8 元起步，三网 BGP 入口最高 2000Mbps，中级套餐还送 Emby 影视库。]]></content>
+  </entry>
+  <entry>
+    <title>宝可梦加速 · ¥8.8 / 月</title>
+    <url>/jctj2027/baokemeng.html</url>
+    <content type="html"><![CDATA[少见的“新疆也能用”的专线机场，8.8 元起步，节点数量给得很足。]]></content>
+  </entry>
+  <entry>
+    <title>Flywarp 飞梭 · ¥12 / 月</title>
+    <url>/jctj2027/flywarp.html</url>
+    <content type="html"><![CDATA[小众 IEPL 专线，规模不大但速度和稳定性目前口碑不错，还支持第三方订阅。]]></content>
+  </entry>
+  <entry>
+    <title>可乐云 · ¥12.9 / 月</title>
+    <url>/jctj2027/keleyun.html</url>
+    <content type="html"><![CDATA[不用梯子也能打开官网的一家，12.9 元 300G，专线档 22 元不限设备。]]></content>
+  </entry>
+  <entry>
+    <title>光年梯 · 约 ¥15 / 月</title>
+    <url>/jctj2027/guangnianti.html</url>
+    <content type="html"><![CDATA[IPLC 专线、最高 2.5Gbps 带宽，用券后 110GB 月套餐约 15 元，高峰期表现优秀。]]></content>
+  </entry>
+  <entry>
+    <title>小黄鸭 · ¥15 / 月</title>
+    <url>/jctj2027/xiaohuangya.html</url>
+    <content type="html"><![CDATA[价格亲民的中转机，覆盖 28 个地区，港日新美等常用节点有基础。]]></content>
+  </entry>
+  <entry>
+    <title>极速云 · ¥16 / 月起</title>
+    <url>/jctj2027/jisuyun.html</url>
+    <content type="html"><![CDATA[年付 118 元给 1000GB/月，适合打算长期每天用的人。]]></content>
+  </entry>
+  <entry>
+    <title>乌龟加速 · ¥18 / 月</title>
+    <url>/jctj2027/wuguijiasu.html</url>
+    <content type="html"><![CDATA[全系 IEPL 专线、送 Emby，主打大容量不限时流量包，适合囤货。]]></content>
+  </entry>
+  <entry>
+    <title>网际快车 · ¥20 / 月（1800G）</title>
+    <url>/jctj2027/wangjikuaiche.html</url>
+    <content type="html"><![CDATA[28 元 1800G，流量给得最猛的一家，4K 秒开、流媒体和 AI 全解锁。]]></content>
+  </entry>
+  <entry>
+    <title>edgenova · ¥20 / 月</title>
+    <url>/jctj2027/edgenova.html</url>
+    <content type="html"><![CDATA[20 元档的全能型 IEPL 专线，AI 全平台解锁，是主力机的稳妥选项。]]></content>
+  </entry>
+  <entry>
+    <title>红杏云 · ¥20 / 月</title>
+    <url>/jctj2027/hongxingyun.html</url>
+    <content type="html"><![CDATA[IEPL 专线 + 移动骨干接入，流媒体和 AI 解锁到位，是主力机的第一梯队。]]></content>
+  </entry>
+  <entry>
+    <title>速界 · ¥20 / 月</title>
+    <url>/jctj2027/sujie.html</url>
+    <content type="html"><![CDATA[2026 年 2 月新开，主打“真 IEPL 内网专线”，2 元试用是最大的诚意。]]></content>
+  </entry>
+  <entry>
+    <title>Maoyun · ¥20 / 月</title>
+    <url>/jctj2027/maoyun.html</url>
+    <content type="html"><![CDATA[官网不用梯子就能打开，注册送 1 天 10G，节点多、测速尚可，适合先试后买。]]></content>
+  </entry>
 </search>
