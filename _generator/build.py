@@ -286,7 +286,7 @@ def comments_panel(a, link=True):
     seed_all = comments_of(slug)
     gh_all = gh_of(slug)
     if seed_all:
-        body = cmt_items(seed_all[:2])
+        body = cmt_items(seed_all[-2:])
     elif gh_all:
         body = gh_items(gh_all[-2:])
     else:
