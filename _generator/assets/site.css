@@ -29,7 +29,7 @@
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
 
 body {
   margin: 0;
@@ -559,6 +559,29 @@ table.rank a:hover { color: var(--brand); }
 .plan-table tr:last-child td { border-bottom: 0; }
 .plan-table td:last-child { color: var(--brand); font-weight: 700; white-space: nowrap; }
 
+.faq-list { display: flex; flex-direction: column; }
+.faq-item { padding: 12px 0; border-bottom: 1px dashed var(--line); }
+.faq-item:last-child { border-bottom: 0; padding-bottom: 0; }
+.faq-item:first-child { padding-top: 0; }
+.faq-item summary {
+  cursor: pointer;
+  list-style: none;
+  font-weight: 700;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--txt);
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "+";
+  float: right;
+  margin-left: 12px;
+  color: var(--brand);
+  font-weight: 800;
+}
+.faq-item[open] summary::after { content: "−"; }
+.faq-item p { margin: 9px 0 2px; font-size: 14px; line-height: 1.85; color: var(--txt-2); }
+
 .cta-band {
   display: flex;
   flex-wrap: wrap;
@@ -799,6 +822,7 @@ table.rank a:hover { color: var(--brand); }
 }
 
 @media (max-width: 720px) {
+  html { scroll-padding-top: 116px; }
   .header-inner { height: auto; flex-wrap: wrap; padding: 10px 0; gap: 10px; min-width: 0; }
   .nav { order: 3; width: 100%; margin-left: 0; min-width: 0; }
   .nav a { padding: 6px 10px; font-size: 13px; }

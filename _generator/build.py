@@ -680,6 +680,21 @@ def build_detail(a, idx):
         else ""
     )
 
+    faq = a.get("faq", [])
+    faq_items = "".join(
+        f'<details class="faq-item"><summary>{esc(q)}</summary><p>{esc(x)}</p></details>'
+        for q, x in faq
+    )
+    faq_html = (
+        f"""
+  <div class="panel" id="airport-faq">
+    <h2>接入与续费常见问题</h2>
+    <div class="faq-list">{faq_items}</div>
+  </div>"""
+        if faq
+        else ""
+    )
+
     backup_btns = "".join(
         f'<a class="btn btn-ghost" href="{esc(u)}" target="_blank" rel="nofollow noopener">{esc(n)}</a>'
         for n, u in a["backups"]
@@ -730,6 +745,7 @@ def build_detail(a, idx):
     <p class="verdict">{esc(a['experience'])}</p>
   </div>
 {notes_html}
+{faq_html}
 {comments_panel(a)}
 
   <div class="panel">
